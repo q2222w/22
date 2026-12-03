@@ -367,9 +367,9 @@ if (window.applicationCache && window.applicationCache.status === 0) {
 
 <main class="stage">
   <div class="command-layout">
-    <aside class="identity-card" aria-label="هوية منصة أمجد">
+    <aside class="identity-card" aria-label="Amjad platform identity">
       <div class="identity-orbit"><span class="orbit-dot"></span>
-        <svg class="controller" viewBox="0 0 180 112" role="img" aria-label="يد تحكم بلايستيشن">
+        <svg class="controller" viewBox="0 0 180 112" role="img" aria-label="PlayStation controller">
           <path d="M43 24C25 24 17 39 12 67L8 88c-2 12 11 18 20 10l21-20h82l21 20c9 8 22 2 20-10l-4-21c-5-28-13-43-31-43-15 0-24 8-34 8H77c-10 0-19-8-34-8Z" fill="#07130c" stroke="url(#padStroke)" stroke-width="3"/>
           <defs><linearGradient id="padStroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39ff85"/><stop offset=".55" stop-color="#e9fff0"/><stop offset="1" stop-color="#ff4545"/></linearGradient></defs>
           <path d="M39 48v27M25.5 61.5h27" stroke="#65ff9a" stroke-width="7" stroke-linecap="round"/>
@@ -381,23 +381,23 @@ if (window.applicationCache && window.applicationCache.status === 0) {
       <div class="identity-name">منصة <strong>أمجد</strong></div>
       <div class="identity-sub">AMJAD <span>AL-THAMER</span></div>
       <div class="identity-line"></div>
-      <div class="identity-note">بوابتك التقنية لعالم الجلبريك</div>
+      <div class="identity-note">Your gateway to the jailbreak world</div>
       <div class="status-lights"><i></i><i></i><i></i><span> SYSTEM ONLINE</span></div>
     </aside>
 
     <section class="panel main-panel">
-      <div class="panel-heading"><span class="live-dot"></span><span>لوحة تشغيل النظام</span><b>PS4</b></div>
+      <div class="panel-heading"><span class="live-dot"></span><span>System Control Panel</span><b>PS4</b></div>
       <h1 id="progress">Loading GoldHEN ... Please Wait</h1>
       <div class="attempt" id="attempt"></div>
       <div class="btns">
-        <button class="btn" id="refresh" type="button">تحديث</button>
-        <button class="btn btn-solid" id="reset" type="button">إعادة الضبط والتحديث</button>
+        <button class="btn" id="refresh" type="button">Refresh</button>
+        <button class="btn btn-solid" id="reset" type="button">Reset &amp; Refresh</button>
       </div>
       <div class="panel-foot"><span>AMJAD SYSTEM</span><span>RED / GREEN EDITION</span></div>
     </section>
 
-    <aside class="meter-card" aria-label="عداد تقدم التشغيل">
-      <div class="meter-title">مؤشر التفعيل</div>
+    <aside class="meter-card" aria-label="Operation progress meter">
+      <div class="meter-title">Progress Monitor</div>
       <div class="ring-wrap">
         <svg class="ring" viewBox="0 0 220 220" aria-hidden="true">
           <defs><linearGradient id="ohabGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22c55e"/><stop offset="55%" stop-color="#16a34a"/><stop offset="100%" stop-color="#ef4444"/></linearGradient></defs>
@@ -406,7 +406,7 @@ if (window.applicationCache && window.applicationCache.status === 0) {
         </svg>
         <div class="ring-label"><span id="pct">0</span><small>%</small></div>
       </div>
-      <div class="meter-caption">نسبة اكتمال العملية</div>
+      <div class="meter-caption">Process Completion</div>
       <div class="meter-bottom"><span class="green-square"></span> LIVE <span class="red-square"></span> CORE</div>
     </aside>
   </div>
@@ -463,7 +463,7 @@ function loadScript(src) {
 
 if (!isPS4) {
   document.addEventListener("DOMContentLoaded", function () {
-    outputConsole.innerHTML = "مخصّص فقط لأجهزة PS4 بإصدارات النظام 5.05 و6.72 ومن 7.00 إلى 14.00.";
+    outputConsole.innerHTML = "Designed for PS4 system software versions 5.05, 6.72, and 7.00 through 14.00 only.";
   });
 } else {
   if (fwNum == 5.05 || fwNum == 5.07) {
